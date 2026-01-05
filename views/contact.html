@@ -1,0 +1,58 @@
+<div class="page-content">
+    <h2>{{title}}</h2>
+    <p>请填写以下表单联系我们：</p>
+    
+    <form name="contactForm" ng-submit="submitForm()" novalidate>
+        <div class="form-group">
+            <label for="name">姓名：</label>
+            <input 
+                type="text" 
+                id="name" 
+                name="name" 
+                ng-model="contact.name" 
+                required 
+                class="form-control"
+                placeholder="请输入您的姓名">
+            <span class="error-message" ng-show="contactForm.name.$touched && contactForm.name.$invalid">
+                姓名是必填项
+            </span>
+        </div>
+
+        <div class="form-group">
+            <label for="email">邮箱：</label>
+            <input 
+                type="email" 
+                id="email" 
+                name="email" 
+                ng-model="contact.email" 
+                required 
+                class="form-control"
+                placeholder="请输入您的邮箱">
+            <span class="error-message" ng-show="contactForm.email.$touched && contactForm.email.$invalid">
+                请输入有效的邮箱地址
+            </span>
+        </div>
+
+        <div class="form-group">
+            <label for="message">留言：</label>
+            <textarea 
+                id="message" 
+                name="message" 
+                ng-model="contact.message" 
+                required 
+                class="form-control"
+                rows="5"
+                placeholder="请输入您的留言"></textarea>
+            <span class="error-message" ng-show="contactForm.message.$touched && contactForm.message.$invalid">
+                留言是必填项
+            </span>
+        </div>
+
+        <button type="submit" class="btn btn-primary" ng-disabled="contactForm.$invalid">
+            提交
+        </button>
+        <a href="#!/" class="btn btn-secondary">返回首页</a>
+    </form>
+</div>
+
+

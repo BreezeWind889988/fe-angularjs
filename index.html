@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN" ng-app="myApp">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AngularJS 示例应用</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- AngularJS 核心库 -->
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.3/angular.min.js"></script>
+    <!-- AngularJS 路由库 -->
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.3/angular-route.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- 导航栏 -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">我的应用</h1>
+                <ul class="nav-menu">
+                    <li><a href="#!/" class="nav-link">首页</a></li>
+                    <li><a href="#!/about" class="nav-link">关于</a></li>
+                    <li><a href="#!/contact" class="nav-link">联系</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- 主要内容区域 -->
+        <main class="main-content">
+            <div ng-view></div>
+        </main>
+
+        <!-- 页脚 -->
+        <footer class="footer">
+            <p>&copy; 2024 AngularJS 示例应用. 保留所有权利.</p>
+        </footer>
+    </div>
+
+    <!-- 应用脚本 -->
+    <script src="app.js"></script>
+    <script src="controllers/homeController.js"></script>
+    <script src="controllers/aboutController.js"></script>
+    <script src="controllers/contactController.js"></script>
+</body>
+</html>
+
+
